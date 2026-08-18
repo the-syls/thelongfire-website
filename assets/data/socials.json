@@ -1,0 +1,46 @@
+{
+  "social": [
+    {
+      "name": "YouTube",
+      "icon": "youtube",
+      "url": "https://www.youtube.com/@thelongfireshow"
+    },
+    {
+      "name": "Rumble",
+      "icon": "rumble",
+      "url": "https://rumble.com/user/TheLongFire"
+    },
+    {
+      "name": "Substack",
+      "icon": "substack",
+      "url": "https://thelongfire.substack.com"
+    },
+    {
+      "name": "X",
+      "icon": "x",
+      "url": "https://x.com/thelongfire"
+    },
+    {
+      "name": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/thelongfireshow/"
+    },
+    {
+      "name": "Reddit",
+      "icon": "reddit",
+      "url": "https://www.reddit.com/r/longfire/"
+    }
+  ],
+  "support": [
+    {
+      "name": "Ko-fi",
+      "icon": "kofi",
+      "url": "https://ko-fi.com/thelongfire"
+    },
+    {
+      "name": "Buy Me a Coffee",
+      "icon": "buymeacoffee",
+      "url": "https://buymeacoffee.com/thelongfire"
+    }
+  ]
+}
